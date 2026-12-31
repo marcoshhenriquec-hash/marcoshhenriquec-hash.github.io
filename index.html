@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Portfólio Marcos Cunha</title>
+<meta name="description" content="Projetos de dados de Marcos Henrique Cunha: avaliação de política pública com 30.042 escolas e painel de estoque em Power BI.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#10131f,#eef1ff);--soft:light-dark(#4a5068,#b3bad6);--zone:light-dark(#eaeffe,#141a30);--line:light-dark(#c3cdf5,#33406e);--blue:light-dark(#1240e0,#8fa6ff);--hero:light-dark(#1240e0,#0d2ba0);--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;line-height:1.25}
+p{margin:0;max-width:66ch}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.hero{background:var(--hero);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{font-size:18px;margin-top:18px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.links a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid #fff;border-radius:4px;color:#fff;font-weight:600;text-decoration:none}
+.links a:first-child{background:var(--sun);border-color:var(--sun);color:#10131f}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+a:hover{text-decoration:underline}
+figure{margin:0}canvas{display:block;width:100%}
+figcaption{margin-top:12px;font-size:15px}
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-bottom:16px;color:var(--soft)}
+.tag{padding:4px 12px;border-radius:4px;font-weight:600;font-size:14px;background:var(--blue);color:var(--bg)}
+.tag.wip{background:var(--sun);color:#10131f}
+.lead{font-size:18px;margin-top:18px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.flow>div{background:var(--zone);padding:24px;border-radius:4px}
+.flow p{margin-top:10px;font-size:15.5px}
+.src{list-style:none;margin:14px 0 0;padding:0}
+.src li{padding:9px 0;border-top:1px solid var(--line)}
+.src li:first-child{border:0}
+.big{font-size:clamp(38px,5vw,52px);color:var(--blue);margin-top:14px}
+.note{margin-top:22px;color:var(--soft);font-size:15px}
+.stock{background:var(--zone)}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px}
+.row{margin-top:20px}
+.row div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.bar{position:relative;height:26px;margin-top:8px;background:var(--bg);border-radius:3px}
+.bar i{display:block;height:100%;border-radius:3px;background:var(--blue)}
+.risk .bar i{background:light-dark(#d92d3a,#ff7480)}.warn .bar i{background:var(--sun)}
+.bar::after{content:"";position:absolute;left:60%;top:-5px;bottom:-5px;width:3px;background:var(--ink)}
+.lt{margin:4px 0 0 60%;transform:translateX(-50%);width:max-content;font-size:14px;color:var(--soft)}
+dl{margin:14px 0 0}dt{font-weight:600;margin-top:16px}dd{margin:2px 0 0;color:var(--soft)}
+.exp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.exp p{margin-top:8px}.exp small{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+footer{background:var(--hero);color:#fff}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+footer .links{margin:0}
+@media(max-width:820px){.hero .in,.two,.flow,.exp{grid-template-columns:minmax(0,1fr)}.exp{gap:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.est{height:26px;margin-top:8px;background:var(--zone);border-radius:3px}.est i{display:block;height:100%;border-radius:3px;background:var(--blue)}.est .raw{background:light-dark(#a9b8ea,#46558c)}
+</style></head><body>
+<header class="band hero"><div class="in">
+<div><h1>Marcos Henrique Cunha</h1>
+<p>Bacharel em Ciências Econômicas pela UFSC, em Joinville. Trato e confiro bases de dados, investigo divergências e transformo regras de negócio em indicadores, com SQL, Python, Excel e Power BI.</p>
+<div class="links"><a href="#tcc">Ver projetos</a><a href="https://www.linkedin.com/in/marcos-henrique-cunha/" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/5547996851797" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<figure><canvas id="dots" role="img" aria-label="Campo com 30.042 pontos, um para cada escola; 7.784 em amarelo tiveram repasse registrado em 2018"></canvas>
+<figcaption>Cada ponto é uma das 30.042 escolas de anos iniciais do meu TCC. Em amarelo, as 7.784 com repasse do programa registrado em 2018.</figcaption></figure>
+</div></header>
+<main>
+<section class="band" id="tcc"><div class="in">
+<div class="top"><span class="tag">Concluído</span><span>TCC em Ciências Econômicas, UFSC, nov. 2026</span></div>
+<h2>Programa Novo Mais Educação e desempenho escolar</h2>
+<p class="lead">Escolas que receberam o programa federal foram melhor ou pior no IDEB? Cruzei quatro bases públicas para responder. As estimativas saíram negativas, mas os testes mostram que elas não bastam para afirmar que o programa reduziu o IDEB.</p>
+<div class="flow">
+<div><h3>Quatro fontes públicas</h3><ul class="src"><li>Censo Escolar</li><li>Sistema Presença (Bolsa Família)</li><li>Repasses do programa</li><li>IDEB</li></ul></div>
+<div><h3>Duas amostras conferidas</h3><div class="big">30.042</div><p>escolas de anos iniciais, e 18.226 de anos finais. Padronizei o código INEP e verifiquei a unicidade por escola e ano antes de cruzar as fontes.</p></div>
+<div><h3>Um indicador de prioridade</h3><div class="big">&gt; 50%</div><p>de beneficiários do Bolsa Família em 2017. Acima desse corte, o repasse em 2018 foi mais frequente: 7,7 pontos percentuais nos anos iniciais e 13,8 nos finais, já com controles.</p></div>
+</div>
+<div class="two">
+<div><h3>Sem comparar escolas parecidas, a diferença pareceria quase três vezes maior</h3>
+<div class="row"><div><b>Anos iniciais, sem controles</b><span>−3,88</span></div><div class="est"><i class="raw" style="width:97%"></i></div></div>
+<div class="row"><div><b>Anos iniciais, com controles</b><span>−1,41</span></div><div class="est"><i style="width:35.2%"></i></div></div>
+<div class="row"><div><b>Anos finais, sem controles</b><span>−1,72</span></div><div class="est"><i class="raw" style="width:43%"></i></div></div>
+<div class="row"><div><b>Anos finais, com controles</b><span>−0,60</span></div><div class="est"><i style="width:15%"></i></div></div>
+<p class="note">Diferença estimada no IDEB de 2019, em pontos (2SLS). Com controles, os intervalos de 95% vão de −2,55 a −0,27 nos anos iniciais e de −1,04 a −0,15 nos finais.</p></div>
+<div><h3>Por que não concluir que o programa piorou as notas</h3><dl>
+<dt>Vulnerabilidade</dt><dd>Escolas com mais alunos do Bolsa Família podem ter IDEB menor por outros motivos além do programa.</dd>
+<dt>Repasse não é execução</dt><dd>O dado mostra que o dinheiro foi registrado, não que as atividades aconteceram.</dd>
+<dt>Teste perto do corte</dt><dd>Entre escolas próximas dos 50%, os resultados foram imprecisos e mudaram com a especificação.</dd></dl></div>
+</div>
+<p class="note">Ferramentas: Python, com pandas e Matplotlib. Método: variáveis instrumentais em dois estágios (2SLS), com erros-padrão robustos. <a href="https://github.com/marcoshhenriquec-hash/Economic-Evaluation-of-the-Novo-Mais-Educa-o-Program" target="_blank" rel="noopener" style="color:var(--blue)">Ver o código no GitHub</a>.</p>
+</div></section>
+<section class="band stock" id="estoque"><div class="in">
+<div class="top"><span class="tag wip">Em andamento</span><span>Projeto pessoal em Power BI, com dados simulados</span></div>
+<h2>Painel de estoque industrial</h2>
+<p class="lead">O painel vai responder a uma pergunta de rotina da indústria: quais materiais podem acabar antes de a próxima compra chegar?</p>
+<div class="two">
+<div><h3>A regra: cobertura contra prazo de entrega</h3>
+<div class="row risk"><div><b>Em risco</b><span>acaba antes de a compra chegar</span></div><div class="bar"><i style="width:34%"></i></div></div>
+<div class="row warn"><div><b>Atenção</b><span>folga de até 5 dias</span></div><div class="bar"><i style="width:65%"></i></div></div>
+<div class="row"><div><b>OK</b><span>folga maior que 5 dias</span></div><div class="bar"><i style="width:92%"></i></div></div>
+<div class="lt">Prazo de entrega</div>
+<p class="note">Barras ilustrativas. Cobertura é o valor em estoque dividido pelo consumo médio diário dos últimos 90 dias.</p></div>
+<div><h3>Em que ponto está</h3><dl>
+<dt>Pronto</dt><dd>Base simulada com 24 materiais, de jan. 2025 a nov. 2026, e a definição dos indicadores.</dd>
+<dt>Fazendo agora</dt><dd>Relações entre as tabelas e a primeira página: valor em estoque, meta, cobertura e itens em risco.</dd>
+<dt>Depois</dt><dd>Segunda página, com pontualidade dos fornecedores e divergência entre estoque e contabilidade.</dd></dl></div>
+</div></div></section>
+<section class="band"><div class="in">
+<h2>Experiência com dados no trabalho</h2>
+<div class="exp">
+<div><h3>Pronta+ Inteligência Empresarial</h3><small>Assistente de Suporte e Sistemas, mar. a out. 2026</small><p>Investiguei divergências fiscais no ERP SCI com SQL e XML, testei se as correções seguiam a regra fiscal e registrei as evidências.</p></div>
+<div><h3>Viajar Faz Bem – SBTUR</h3><small>Estágio financeiro, ago. 2023 a out. 2024</small><p>Consolidei e conferi bases em Excel, mantive um painel em Power BI e escrevi o playbook das rotinas do setor.</p></div>
+<div><h3>Valor e Foco Consultoria</h3><small>Estágio em projetos, fev. a jul. 2023</small><p>Levantei e tratei dados primários e secundários para pesquisas de mercado e relatórios setoriais.</p></div>
+</div></div></section>
+</main>
+<footer class="band"><div class="in"><div><h2>Vamos conversar?</h2><p style="margin-top:10px">Joinville, Jaraguá do Sul e região. Inglês fluente.</p></div>
+<div class="links"><a href="https://www.linkedin.com/in/marcos-henrique-cunha/" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/5547996851797" target="_blank" rel="noopener">WhatsApp (47) 99685-1797</a><a href="mailto:marcoshhenriquec@gmail.com">marcoshhenriquec@gmail.com</a></div></div></footer>
+<script>{
+const c=document.getElementById('dots'),N=30042;let last=0;
+const draw=()=>{const w=c.parentElement.clientWidth;if(!w||w===last)return;last=w;
+const r=window.devicePixelRatio||1,W=Math.round(w*r),p=Math.max(2,Math.round(Math.sqrt(W*W*.74/N))),cols=Math.floor(W/p),rows=Math.ceil(N/cols);
+c.width=W;c.height=rows*p;c.style.height=rows*p/r+'px';
+const x=c.getContext('2d'),g=x.createLinearGradient(0,0,W,rows*p);g.addColorStop(0,'#fff');g.addColorStop(1,'#7f9bff');x.fillStyle=g;
+const s=Math.max(1,Math.round(p*.6));for(let i=0;i<N;i++){x.fillStyle=i<7784?'#ffd23f':g;x.fillRect(i%cols*p,Math.floor(i/cols)*p,s,s)}};
+const ro=new ResizeObserver(draw);ro.observe(c.parentElement);draw();
+}</script></body></html>
